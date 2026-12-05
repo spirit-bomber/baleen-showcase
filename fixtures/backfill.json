@@ -1,0 +1,8 @@
+{
+  "events": [
+    {"event_id": "recovery-settle", "record_id": "demo-coral", "revision": 3, "state": "settled"}
+  ],
+  "expected": {
+    "demo-coral": "settled"
+  }
+}
