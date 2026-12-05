@@ -1,0 +1,13 @@
+{
+  "events": [
+    {"event_id": "sample-a", "record_id": "demo-amber", "revision": 1, "state": "observed"},
+    {"event_id": "sample-c", "record_id": "demo-amber", "revision": 3, "state": "settled"},
+    {"event_id": "sample-b", "record_id": "demo-amber", "revision": 2, "state": "recorded"},
+    {"event_id": "sample-a", "record_id": "demo-amber", "revision": 1, "state": "observed"},
+    {"event_id": "sample-d", "record_id": "demo-blue", "revision": 1, "state": "observed"}
+  ],
+  "expected": {
+    "demo-amber": "settled",
+    "demo-blue": "observed"
+  }
+}
